@@ -15,6 +15,29 @@ body:
       placeholder: sk1lek
     validations:
       required: false
+      
+  - type: input
+    id: date
+    attributes:
+      label: Data wystąpienia
+      description: Kiedy zauważyłeś/aś błąd?
+      placeholder: np. 2025-06-25 18:00
+    validations:
+      required: true
+
+  - type: dropdown
+    id: game_mode
+    attributes:
+      label: Tryb gry
+      description: Wybierz tryb gry, w którym wystąpił błąd.
+      options:
+        - EarthSMP
+        - Hub
+        - Proxy
+        - Event
+        - Inny / Nie dotyczy
+    validations:
+      required: true
 
   - type: textarea
     id: description
