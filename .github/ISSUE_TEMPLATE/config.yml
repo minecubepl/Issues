@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🚨 Zgłoś krytyczny błąd lub exploit
+    url: https://discord.gg/minecube
+    about: Nie zgłaszaj exploitów ani błędów krytycznych przez GitHub. Skontaktuj się bezpośrednio z administracją na Discordzie.
+  - name: 💬 Discord serwera MineCube
+    url: https://discord.gg/minecube
+    about: Dołącz na Discorda, aby być na bieżąco, porozmawiać z administracją albo uzyskać pomoc.
