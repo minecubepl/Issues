@@ -1,0 +1,73 @@
+name: 💡 Propozycja funkcji
+description: Użyj tego szablonu, aby zaproponować nową funkcję lub ulepszenie
+labels: [feature]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Dzięki za propozycję! Opisz ją jak najdokładniej – pomoże nam to ocenić jej przydatność i możliwość wdrożenia.
+
+  - type: input
+    id: nick
+    attributes:
+      label: Nick gracza
+      description: Kto zgłasza propozycję?
+      placeholder: sk1lek
+    validations:
+      required: false
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: Opis pomysłu
+      description: Na czym polega Twoja propozycja?
+      placeholder: |
+        Przykład: Proponuję dodać system osiągnięć dla graczy na trybie EarthSMP, który nagradza za eksplorację i zabijanie bossów.
+    validations:
+      required: true
+
+  - type: textarea
+    id: benefits
+    attributes:
+      label: Dlaczego to jest przydatne?
+      description: Jak ta funkcja poprawiłaby rozgrywkę lub komfort graczy?
+      placeholder: |
+        Przykład: Zwiększy zaangażowanie graczy i zmotywuje ich do eksploracji.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: game_mode
+    attributes:
+      label: Dotyczy trybu gry
+      description: Wybierz tryb gry, którego dotyczy propozycja.
+      options:
+        - EarthSMP
+        - Hub
+        - Proxy
+        - Event
+        - Ogólnie / Wszystkie
+        - Inny / Nie dotyczy
+    validations:
+      required: true
+
+  - type: textarea
+    id: inspiration
+    attributes:
+      label: Inspiracje lub przykłady
+      description: Czy gdzieś widziałeś coś podobnego? Masz link, screen, opis?
+    validations:
+      required: false
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Jak ważna jest ta funkcja?
+      description: Jak bardzo zależy Ci na dodaniu tej funkcji?
+      options:
+        - Niska – fajnie by było, ale nie jest to konieczne
+        - Średnia – byłoby super, ale mogę poczekać
+        - Wysoka – to coś bardzo potrzebnego
+        - Kluczowa – bez tego nie wyobrażam sobie gry
+    validations:
+      required: true
