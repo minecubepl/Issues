@@ -1,0 +1,61 @@
+name: 🐞 Zgłoś błąd
+description: Użyj tego szablonu, aby zgłosić błąd w działaniu serwera
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Dzięki za zgłoszenie błędu! Wypełnij poniższe informacje jak najdokładniej.
+
+  - type: input
+    id: nick
+    attributes:
+      label: Nick gracza
+      description: Podaj nick gracza zgłaszającego
+      placeholder: sk1lek
+    validations:
+      required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Opis błędu
+      description: Opisz dokładnie, na czym polega problem.
+      placeholder: Co się stało? Czego się spodziewałeś/aś?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Kroki do odtworzenia
+      description: Jak można odtworzyć ten błąd? Wypisz kolejne kroki.
+      placeholder: |
+        1. Wejdź na serwer
+        2. Zrób X
+        3. Kliknij Y
+        4. Występuje błąd Z
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Jak poważny jest ten błąd?
+      description: Czy ten błąd psuje grę?
+      options:
+        - Niski – drobna usterka
+        - Średni – trochę przeszkadza w grze
+        - Wysoki – mocno przeszkadza lub psuje grę
+        - Krytyczny – wpływa na bezpieczeństwo, ekonomię lub exploity
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Dodatkowe informacje
+      description: Wszystko inne, co może pomóc zrozumieć lub naprawić błąd (np. czy pojawia się zawsze, co mogło go wywołać, inne obserwacje).
+      placeholder: np. Zauważyłem, że występuje tylko na wersji 1.20.1, w nocy i tylko z plecakiem w EQ.
+    validations:
+      required: false
